@@ -1,0 +1,18 @@
+{
+  "name": "trivy-license-vulnerable-app",
+  "version": "1.0.0",
+  "description": "Test app with vulnerable licenses",
+  "license": "MIT",
+  "dependencies": {
+    "gpl-package": "^1.0.0",
+    "agpl-package": "^2.0.0",
+    "lgpl-package": "^3.0.0",
+    "sspl-package": "^4.0.0",
+    "busl-package": "^1.1.0",
+    "noncommercial-package": "^5.0.0",
+    "sharealike-package": "^6.0.0",
+    "eupl-package": "^7.0.0",
+    "mpl-package": "^8.0.0",
+    "proprietary-package": "^9.0.0"
+  }
+}

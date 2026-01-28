@@ -1,0 +1,17 @@
+source 'https://rubygems.org'
+
+# GPL licensed gem
+gem 'gnuplot', '~> 2.6'
+
+# AGPL licensed gem (example)
+gem 'agpl-gem', '~> 1.0'
+
+# SSPL licensed gem (example)
+gem 'sspl-gem', '~> 2.0'
+
+# Proprietary gem
+gem 'proprietary-sdk', '~> 3.0'
+
+# Normal gems
+gem 'rails', '~> 7.0'
+gem 'sqlite3', '~> 1.4'

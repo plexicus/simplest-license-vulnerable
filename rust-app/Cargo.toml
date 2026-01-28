@@ -1,0 +1,10 @@
+[package]
+name = "trivy-license-vulnerable-rust"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0"
+
+[dependencies]
+agpl-crate = { version = "1.0", license = "AGPL-3.0" }
+sspl-crate = { version = "2.0", license = "SSPL-1.0" }
+proprietary-crate = { version = "3.0", license = "Proprietary" }

@@ -1,0 +1,48 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+tmp/
+temp/
+
+# Ignore real node_modules (but we are using fake ones, so keep them)
+# !node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# Go
+go-app/go.sum
+
+# Rust
+rust-app/target/
+rust-app/Cargo.lock
+
+# Java
+java-app/target/
+
+# Ruby
+ruby-app/.bundle/
+ruby-app/vendor/
+
+# .NET
+dotnet-app/bin/
+dotnet-app/obj/

@@ -1,0 +1,11 @@
+# Python dependencies with problematic licenses
+mysql-connector-python==8.0.33  # GPL-2.0
+python-igraph==0.10.6           # GPL-2.0+
+pyqt5==5.15.9                   # GPL-3.0
+django==4.2.7                   # BSD-3-Clause (acceptable)
+requests==2.31.0                # Apache-2.0 (acceptable)
+numpy==1.24.3                   # BSD-3-Clause (acceptable)
+pandas==2.0.3                   # BSD-3-Clause (acceptable)
+agpl-package==1.0.0             # AGPL-3.0
+sspl-database==2.0.0            # SSPL-1.0
+proprietary-sdk==3.0.0          # Proprietary

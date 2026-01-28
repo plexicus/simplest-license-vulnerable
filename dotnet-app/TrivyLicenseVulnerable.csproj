@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- GPL licensed package -->
+    <PackageReference Include="MySql.Data" Version="8.0.33" />
+    <!-- AGPL licensed package (example) -->
+    <PackageReference Include="Agpl.Package" Version="1.0.0" />
+    <!-- SSPL licensed package (example) -->
+    <PackageReference Include="MongoDB.Driver" Version="2.22.0" />
+    <!-- Proprietary package -->
+    <PackageReference Include="Proprietary.SDK" Version="3.0.0" />
+  </ItemGroup>
+
+</Project>
